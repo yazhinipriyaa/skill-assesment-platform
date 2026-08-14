@@ -1,0 +1,13 @@
+# Environment variables (NEVER commit this)
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
